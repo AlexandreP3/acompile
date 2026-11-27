@@ -1,0 +1,5 @@
+# Arquivos de sistema / ambiente
+.directory
+.DS_Store
+Thumbs.db
+*~

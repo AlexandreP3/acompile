@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Acompile - Portfólio de desenvolvimento web, tecnologia e soluções digitais.">
+    <!-- SEO adicional -->
+    <meta name="author" content="Alexandre - Acompile">
+    <meta name="keywords" content="Acompile, Alexandre, Desenvolvedor Web, Portfólio, HTML, CSS, JavaScript, Front-end">
+    <meta name="theme-color" content="#7165ff">
+
+    <!-- Open Graph (Prévia para Linkedin, Whatsapp, etc.) -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Acompile | Alexandre - Desenvolvedor Web">
+    <meta property="og:description" content="Portfólio de desenvolvimento web, tecnologia e soluções digitais.">
+    <meta property="og:image" content="https://alexandrep3.github.io/acompile/assets/preview.png">
+    <meta property="og:url" content="https://alexandrep3.github.io/acompile/">
+    <meta property="og:locale" content="pt_BR">
+    <title>Acompile | Desenvolvedor Web</title>
+    <!-- Icone da aba -->
+     <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+    <!-- Google Fonts: Inter e JetBrains Mono -->
+     <link rel="preconnect" href="https://fonts.googleapis.com">
+     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+    <!--Arquivo CSS-->
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+<body>
+
+    <header>
+        <nav>
+            <a href="#inicio" class="logo">
+                <img src="assets/favicon.svg" alt="Logo Acompile" class="logo-icon">
+                Acompile<span>.</span>
+            </a>
+            <ul id="menu-list">
+                <li><a href="#inicio" data-i18n="nav_inicio">Início</a></li>
+                <li><a href="#sobre" data-i18n="nav_sobre">Sobre mim</a></li>
+                <li><a href="#tecnologias" data-i18n="nav_tech">Tecnologias</a></li>
+                <li><a href="#projetos" data-i18n="nav_projetos">Projetos</a></li>
+                <li><a href="#contato" data-i18n="nav_contato">Contato</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button id="lang-btn" aria-label="Mudar idioma">🇺🇸 EN</button>
+                <button id="menu-toggle" aria-label="Abrir menu" aria-expanded="false">☰</button>
+            </div>
+        </nav>
+        
+    </header>
+    <!-- CONTEÚDO PRINCIPAL -->
+    <main>
+        <!--APRESENTAÇÃO-->
+        <section id="inicio">
+            <p data-i18n="hero_boas_vindas">Olá, seja bem-vindo ao meu universo digital</p>
+
+            <h1 data-i18n="hero_titulo">
+                Transformando ideias em 
+                <span>soluções digitais</span>
+            </h1>
+
+            <p data-i18n="hero_desc">
+                Sou estudante de desenvolvimento de sistemas,
+                apaixonado por tecnologia e desenvolvimento web.
+                Estou construindo soluções que unem criatividade,
+                lógica e inovação.
+            </p>
+
+            <div class="hero-actions">
+                <a href="#projetos" data-i18n="btn_projetos">Conheça meus projetos</a>
+                <a href="#sobre" class="btn-outline" data-i18n="btn_sobre">Saiba mais sobre mim</a>
+            </div>
+
+        </section>
+
+        <!--Sobre mim-->
+        <section id="sobre">
+            <h2 data-i18n="sobre_titulo">Sobre mim</h2>
+            
+            <p data-i18n="sobre_desc">
+                Minha trajetória une experiência profissional,
+                tecnologia e criatividade.
+
+                Atualmente estou estudando desenvolvimento de
+                sistemas e aprimorando meus conhecimentos em
+                HTML, CSS e JavaScript.
+            </p>
+            <div class="code-window">
+                <div class="code-header">
+                    <span class="dot red"></span>
+                    <span class="dot yellow"></span>
+                    <span class="dot green"></span>
+                    <span class="file-name">alexandre.js</span>
+                    <button id="compile-btn" data-i18n="btn_compilar">▶ Compilar</button>
+                </div>
+                <pre><code>const dev = {
+  nome: "Alexandre",
+  foco: "Desenvolvimento Web",
+  stack: ["HTML5", "CSS3", "JavaScript"],
+  status: "Pronto para novos desafios"
+};</code></pre>
+                <div id="compile-output"></div>
+            </div>
+        </section>
+
+        <!--TECNOLOGIAS-->
+        <section id="tecnologias">
+            <h2 data-i18n="tech_titulo">Tecnologias</h2>
+
+            <p data-i18n="tech_desc">Ferramentas e linguagens que estou estudando</p>
+
+            <ul>
+                <li>HTML5</li>
+                <li>CSS3</li>
+                <li>JavaScript</li>
+                <li>Git e GitHub</li>
+            </ul>
+        </section>
+
+        <!--PROJETOS -->
+        <section id="projetos">
+            <h2 data-i18n="proj_titulo">Meus projetos</h2>
+
+            <p data-i18n="proj_desc">
+                Aplicações e experiências desenvolvidas
+                durante minha jornada de aprendizado.
+            </p>
+
+            <div class="projetos-grid" id="github-repos">
+                <article class="projeto-destaque">
+                    <h3>HelpDesk Acompile</h3>
+                    <p data-i18n="helpdesk_desc">
+                        Sistema de gerenciamento de chamados
+                        e atendimentos técnicos.
+                    </p>
+                    <div class="card-footer">
+                        <span data-i18n="helpdesk_status">Em desenvolvimento</span>
+                    </div>
+                </article>
+                <p id="github-status" class="github-status" data-i18n="github_carregando">
+                    Carregando projetos do GitHub...
+                </p>
+            </div>
+        </section>
+
+        <!--Contato -->
+        <section id="contato">
+            <h2 data-i18n="contato_titulo">Vamos conversar?</h2>
+            <p data-i18n="contato_desc">
+                Estou aberto a oportunidades, conexões
+                profissionais e novos desafios.
+            </p>
+            <div class="contato-links">
+                <a href="https://github.com/AlexandreP3" target="_blank" rel="noopener noreferrer" data-i18n="btn_github">
+                    💻 Meu GitHub
+                </a>
+                <a href="https://www.linkedin.com/in/alexandre-p-22b82921a/" target="_blank" rel="noopener noreferrer" class="btn-outline"> 
+                    💼 LinkedIn
+                </a>
+                <a href="https://wa.me/5500000000000" target="_blank" rel="noopener noreferrer" class="btn-outline">
+                    💬 WhatsApp
+                </a>
+                <a href="mailto:penhaxandy130@gmail.com" class="btn-outline" data-i18n="btn_email">
+                    ✉ Enviar E-mail
+                </a>
+
+            </div>
+        </section>
+
+    </main>
+    
+    <footer>
+        <p data-i18n="footer_texto">© 2026 Acompile. Desenvolvido com dedicação.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+
+
+    
+</body>
+</html>
